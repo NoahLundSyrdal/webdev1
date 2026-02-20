@@ -1,0 +1,41 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Navbar Component > matches the snapshot 1`] = `
+<DocumentFragment>
+  <div
+    class="header"
+  >
+    <div
+      class="logo"
+    >
+      <h1
+        class="logo-title"
+      >
+        Leftovers
+      </h1>
+    </div>
+    <nav
+      class="navigation"
+    >
+      <a
+        class="link"
+        href="/"
+      >
+        Home
+      </a>
+      <a
+        class="link"
+        href="/favorites"
+      >
+        Favorites
+      </a>
+      <a
+        class="link"
+        href="/about"
+      >
+        About
+      </a>
+    </nav>
+  </div>
+</DocumentFragment>
+`;
